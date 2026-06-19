@@ -1,0 +1,34 @@
+name: Task or research
+description: Track implementation, validation, documentation, or research work.
+title: "[TASK] "
+labels: []
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: State the measurable result, not only the activity.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Include in-scope and out-of-scope systems or identities.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] Implementation or research is complete
+        - [ ] Validation evidence is recorded
+        - [ ] Documentation is updated
+        - [ ] Sensitive information is sanitized
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies, risks, and references

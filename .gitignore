@@ -1,0 +1,28 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
+*.pem
+*.cer
+*.crt
+secrets/
+
+# Raw exports, logs, and transient evidence
+*.log
+exports/
+evidence/private/
+tmp/
+
+# Infrastructure state
+*.tfstate
+*.tfstate.*
+.terraform/

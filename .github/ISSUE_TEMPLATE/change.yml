@@ -1,0 +1,51 @@
+name: Infrastructure change
+description: Plan a standard, normal, or emergency lab change.
+title: "[CHANGE] "
+labels: ["type/change"]
+body:
+  - type: dropdown
+    id: class
+    attributes:
+      label: Change class
+      options: [Standard, Normal, Emergency]
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Purpose and scope
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk, impact, and dependencies
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Implementation plan
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation and success criteria
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback trigger and procedure
+    validations:
+      required: true
+  - type: checkboxes
+    id: controls
+    attributes:
+      label: Pre-change controls
+      options:
+        - label: Backup, snapshot, or recovery path confirmed
+          required: true
+        - label: Secrets and evidence sanitization considered
+          required: true
